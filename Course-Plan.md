@@ -34,8 +34,8 @@ Ben Fry and Casey ... realised that creative coding was unnecessarily difficult 
 
 p5.js is JavaScript, but it won't be able to run standalone in a normal web page without the associated p5.js libraries, which have two purposes:
 
-1) Make JavaScript easier to write for beginners
-2) Tailor the coding environment specifically for interactive and visual tasks
+1. Make JavaScript easier to write for beginners
+2. Tailor the coding environment specifically for interactive and visual tasks
 
 Note that JavaScript has grown into a comprehensive programming language that can rival many other successful languages like Java. p5.js provides a 'sandbox' environment that limits it somewhat to specific tasks around visualisation and interaction. However, the skills you learn in this course with JavaScript will be mappable to other uses in future courses such as the Interactive App Development course where you will be using JavaScript for interactive websites.
 
