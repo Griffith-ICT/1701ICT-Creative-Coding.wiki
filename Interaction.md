@@ -22,8 +22,19 @@ The iPhone popularised the use of capacitive touch screens and also multi-touch.
 
 From a programming perspective tracking direct touch is not overly different to tracking mouse movements and clicks. However touch also has the concept of a *gesture* which can become very complex. For example, when does a two finger pinch become a two finger swipe if the fingers change ever so slightly? There are also algorithms to ignore spurious input like the palm of the hand resting on the display.
 
+In this course we will be primarily focussed on mouse and touch interaction. 
 
+## Physical Interaction
 
+There are however other forms of interaction which allow the user to break away from the constraints of the screen.
+
+Special USB switches can be connected to more artistic forms of interaction. Changes in these USB devices can be detected and allow for the program to respond.
+
+## Alternative forms of output
+
+We've mostly talked about input but there are other forms of output apart from the screen and sound.
+
+An interesting and shocking example is that of a program that causes a real gun to fire (in an enclosed transparent box), every time a murder occurs in the US. The 'input' to the program is an *API* which provides realtime data on murders.
 
 
 
