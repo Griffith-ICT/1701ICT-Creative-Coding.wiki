@@ -1,4 +1,4 @@
-Welcome to the 1701ICT-Creative-Coding wiki!
+Welcome to the 1701ICT Creative Coding wiki!
 
 [Course Plan](Course Plan)
 - [Assessments](Assessments)
