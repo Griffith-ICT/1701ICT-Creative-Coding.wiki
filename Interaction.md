@@ -18,7 +18,11 @@ In user interface design there is a concept of 'direct interaction'. For example
 
 There are various forms of touch screens and they have their advantages and disadvantages. The most common currently is the capacitive glass touch screen which supports multiple touch and doesn't require the screen to pressed (just touched).
 
-The iPhone popularised the use of capacitive touch screens and also multi-touch. Apple's early work on the iPhone introduced new forms of interaction such as pinch-to-zoom and swiping. These forms of interaction are also now available on multi-touch trackpads.
+The iPhone popularised the use of capacitive touch screens and also multi-touch. Apple's early work on the iPhone introduced new forms of interaction such as pinch-to-zoom and swiping. These forms of interaction are also now available on multi-touch trackpads. Other manufacturers have touch screen desktops and laptops. Apple now has an OLED touchbar above the keyboard on some laptops.
+
+From a programming perspective tracking direct touch is not overly different to tracking mouse movements and clicks. However touch also has the concept of a *gesture* which can become very complex. For example, when does a two finger pinch become a two finger swipe if the fingers change ever so slightly? There are also algorithms to ignore spurious input like the palm of the hand resting on the display.
+
+
 
 
 
