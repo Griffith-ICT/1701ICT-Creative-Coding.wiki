@@ -1,3 +1,3 @@
-Labs
-Quizzes
-Assignments
+# Labs
+# Quizzes
+# Assignments
