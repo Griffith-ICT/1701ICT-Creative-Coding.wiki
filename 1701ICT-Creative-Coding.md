@@ -14,4 +14,4 @@ Welcome to the 1701ICT Creative Coding wiki!
 
 ### Week 2
 
-[JavaScript Introduction](JavaScript Introduction)
+[Some Programming Concepts](Some Programming Concepts)
