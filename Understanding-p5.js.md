@@ -28,3 +28,4 @@ A function is a block of code. It starts with the word `function` followed by th
     {
     }
 
+But [what can p5.js _really_ do](p5.js examples)?
