@@ -1,5 +1,7 @@
 Welcome to the 1701ICT Creative Coding wiki!
 
+### Week 1
+
 [Course Plan](Course Plan)
 - [Assessments](Assessments)
 - [A short history of procedural art](A short history of procedural art)
@@ -10,3 +12,4 @@ Welcome to the 1701ICT Creative Coding wiki!
 - [Understanding p5.js](Understanding p5.js)
 - [p5.js examples](p5.js examples)
 
+### Week 2
