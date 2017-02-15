@@ -31,3 +31,10 @@ If the syntax is not correct we will get an error. The p5.js Web Editor will hig
 
 Unfortunately in this case the error is not all that understandable! That unfortunately is not uncommon with syntax errors but at least it gives the location of the error (some error messages are better).
 
+## Calling Functions
+
+setup() and draw() are functions we created (although we have to call them setup and draw as p5.js will be calling them).
+
+p5.js provides a whole library of functions we can _call_ or _execute_ to do things for us. Last week we looked at the createCanvas() and background() functions which set the canvas size in pixels and set the background colour respectively.
+
+Calling a function is simpler 
