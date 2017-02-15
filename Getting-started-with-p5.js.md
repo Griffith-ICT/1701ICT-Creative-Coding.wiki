@@ -1,0 +1,3 @@
+There are a few ways to use p5.js. 
+
+The way we are going to look at initially is...
