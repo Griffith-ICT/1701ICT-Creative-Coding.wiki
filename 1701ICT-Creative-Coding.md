@@ -13,3 +13,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 - [p5.js examples](p5.js examples)
 
 ### Week 2
+
+[JavaScript Introduction](JavaScript Introduction)
