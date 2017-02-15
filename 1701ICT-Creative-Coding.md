@@ -6,4 +6,7 @@ Welcome to the 1701ICT Creative Coding wiki!
 - [Interaction](Interaction)
 
 [p5.js Introduction](p5.js Introduction)
+- [Getting Started with p5.js](Getting Started with p5.js)
+- [Understanding p5.js](Understanding p5.js)
+- [p5.js examples](p5.js examples)
 
