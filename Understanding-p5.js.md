@@ -19,3 +19,12 @@ The `setup()` function is run once at the beginning. Any sort of intialisation y
 ## draw() function
 
 The `draw()` function is run regularly. Whenever we want to draw to the contents of our canvas this function will run. So where `setup()` only runs once, and it runs before `draw()` is ever called, `draw()` can run as many times as is needed to change what is drawn on the canvas. It only needs to run once to completely draw to the canvas. However it would need to run multiple times for animations, or to change the display based on some interaction.
+
+## What is a function?
+
+A function is a block of code. It starts with the word `function` followed by the name of the function (the name is actually optional in some cases, but required for the setup and draw functions), followed by open and close parentheses (parameters can go here, but we'll discuss those later, followed by curly braces. Inside the curly braces is our code which will run.
+
+function _name_() 
+{
+}
+
