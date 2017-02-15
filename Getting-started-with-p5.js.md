@@ -9,4 +9,11 @@ The way we are going to look at initially is the new [Web Editor](https://alpha.
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Web%20Editor%20Sign%20up.png)
 
+Whenever you create a new project it creates a new project name for you (e.g. "Damaged Sleep"):
+
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Web%20Editor%20-%20Project%20Name.png)
+
+You can click the project name to edit it.
+
+Buttons across the top allow you to save the project. You can create a new one and also open previous ones.
 
