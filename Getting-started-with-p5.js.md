@@ -18,3 +18,10 @@ You can click the project name to edit it.
 Buttons across the top allow you to save the project. You can create a new one and also open previous ones.
 
 Click the "Play" button at the top to run the project. The project will draw into the area on the right. By default it draws a grey square by setting the background colour of the 400x400 pixel canvas.
+
+## Try changing something
+
+Try changing the number in `background(220)` to something else (note it needs to be in the range 0-255), for example background(100). Run the project again.
+
+background() sets the background colour of the canvas to a greyscale value. 255 is white and 0 is black. You can also specify a red, green, and blue colour, by specifying three values in the range 0-255, for example background(220, 0, 0).
+
