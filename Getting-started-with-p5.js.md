@@ -21,7 +21,9 @@ Click the "Play" button at the top to run the project. The project will draw int
 
 ## Try changing something
 
-Try changing the number in `background(220)` to something else (note it needs to be in the range 0-255), for example background(100). Run the project again.
+Try changing the number in `background(220)` to something else (note it needs to be in the range 0-255), for example `background(100)`. Run the project again.
 
-background() sets the background colour of the canvas to a greyscale value. 255 is white and 0 is black. You can also specify a red, green, and blue colour, by specifying three values in the range 0-255, for example background(220, 0, 0).
+`background()` sets the background colour of the canvas to a greyscale value. `255` is white and `0` is black. You can also specify a red, green, and blue colour, by specifying three values in the range 0-255, for example `background(220, 0, 0)`. Try it and other combinations.
+
+You can also change the numbers in `createCanvas(400,400)`. This command sets up the entire drawing canvas. By changing its size it will change the size of the background colour. For example you could change it to `createCanvas(100,500)`.
 
