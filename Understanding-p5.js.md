@@ -22,9 +22,9 @@ The `draw()` function is run regularly. Whenever we want to draw to the contents
 
 ## What is a function?
 
-A function is a block of code. It starts with the word `function` followed by the name of the function (the name is actually optional in some cases, but required for the setup and draw functions), followed by open and close parentheses (parameters can go here, but we'll discuss those later, followed by curly braces. Inside the curly braces is our code which will run.
+A function is a block of code. It starts with the word `function` followed by the name of the function (the name is actually optional in some cases, but required for the `setup` and `draw` functions), followed by open and close parentheses (parameters can go here, but we'll discuss those later), followed by curly braces. Inside the curly braces is our code which will run.
 
-function _name_() 
-{
-}
+    function name() 
+    {
+    }
 
