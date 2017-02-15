@@ -27,3 +27,4 @@ Try changing the number in `background(220)` to something else (note it needs to
 
 You can also change the numbers in `createCanvas(400,400)`. This command sets up the entire drawing canvas. By changing its size it will change the size of the background colour. For example you could change it to `createCanvas(100,500)`.
 
+Let's [understand p5.js](Understanding p5.js) further...
