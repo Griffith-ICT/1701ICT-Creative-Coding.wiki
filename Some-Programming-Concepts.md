@@ -29,5 +29,5 @@ If the syntax is not correct we will get an error. The p5.js Web Editor will hig
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Web%20Editor%20-%20Syntax%20Error.png)
 
-Unfortunately in this case the error is not all that understandable! That unfortunately not uncommon with syntax errors but at least it gives the location of the error (some error messages are better).
+Unfortunately in this case the error is not all that understandable! That unfortunately is not uncommon with syntax errors but at least it gives the location of the error (some error messages are better).
 
