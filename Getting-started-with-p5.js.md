@@ -17,3 +17,4 @@ You can click the project name to edit it.
 
 Buttons across the top allow you to save the project. You can create a new one and also open previous ones.
 
+Click the "Play" button at the top to run the project. The project will draw into the area on the right. By default it draws a grey square by setting the background colour of the 400x400 pixel canvas.
