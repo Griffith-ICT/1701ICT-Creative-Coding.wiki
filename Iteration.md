@@ -67,3 +67,25 @@ Note that we can assign a value at the same time as we _declare_ the variable:
 
 In our loop we need a counter variable. You can call it whatever you like. Often the letter `i` is used. However you could also use the variable name `count`.
 
+Typically the counter variable is initialised to zero, however it may start at other numbers.
+
+Hence in the example above the initialisation is `var i = 0`.
+
+## Comparison
+
+A loop requires a way to end. The second part of the loop is the comparison, it compares the counter variable's value to another number to see if the loop should end. In the example above the variable i was compared with the value 10. It is written as `i < 10`. The loop will continue if the result of the expression is true. `i` starts with the value 0. We know that `0 < 10`, it is true, therefore the loop will continue to execute.
+
+The counter variable will increment once each time through the loop. Therefore it will have the values:
+
+    0, 1, 2, 3, 4, 5, ...
+
+When will the loop stop? When the comparison becomes false.
+
+When i is 9 the comparison is still true `9 < 10` however when i becomes 10, the comparison is no longer true. `10 < 10` is false. The loop will no execute when i is 10. Therefore the loop will execute for the following values of `i`:
+
+    0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+
+Because `i` starts at 0, the total number of times the loop executes is 10, even though the last value is only 9.
+
+
+
