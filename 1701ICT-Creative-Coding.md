@@ -21,3 +21,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Co-ordinates](Co-ordinates)
 
 [Shapes](Shapes)
+
+[Colour](Colour)
