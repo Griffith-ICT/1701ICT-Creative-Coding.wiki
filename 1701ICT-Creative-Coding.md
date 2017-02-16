@@ -25,3 +25,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Colour](Colour)
 
 [Iteration](Iteration)
+
+[Using loops](Using loops)
