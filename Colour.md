@@ -36,4 +36,6 @@ Specifying alpha values allows for transparency. In the following example the pi
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Alpha%20Fill%20Colour.png)
 
+## Stroke Colour
 
+The stroke refers to the outline of the shape. The stroke colour can be set using `strokeColor()` and it can be removed altogether using `noStroke()`.
