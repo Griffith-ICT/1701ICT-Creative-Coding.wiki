@@ -27,3 +27,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Iteration](Iteration)
 
 [Using loops](Using loops)
+
+[Nested loops](Nested loops)
