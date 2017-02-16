@@ -16,3 +16,5 @@ The second parameter is the y co-ordinate, the ellipse will be drawn 46 pixels d
 
 The next two parameters are the width and the height. Therefore the right side of the ellipse will be 55 pixels to the right of the left edge of the ellipse. The bottom side of the ellipse will be 55 pixels down from the top of the ellipse.
 
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Co-ordinates.png)
+
