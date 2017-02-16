@@ -93,5 +93,9 @@ Each time through the loop we need to increment the counter. In the example abov
 
 Another longer way to write the same thing is: `i = i + 1`. The right hand side of the `=` is always executed first. Initially `i` has the value 0, so `0 + 1` is 1 which is then assigned to `i`. So if `i` is zero, then after the increment it becomes 1. However, we can have larger increments. `i = i + 2` adds 2 to the value of `i` each time through the loop.
 
+## Where to use loops?
 
+Loops are used extensively in computer programs. One thing that computers are good at is automation. Computers don't mind doing hundreds, thousands, even millions of the same thing over and over again! Computers do this using loops.
+
+In this course we will use loops to automatically position shapes for visualisations and automatically generate colour gradients, as well as animations.
 
