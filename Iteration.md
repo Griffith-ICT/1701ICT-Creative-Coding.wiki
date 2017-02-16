@@ -87,5 +87,11 @@ When i is 9 the comparison is still true `9 < 10` however when i becomes 10, the
 
 Because `i` starts at 0, the total number of times the loop executes is 10, even though the last value is only 9.
 
+## Increment
+
+Each time through the loop we need to increment the counter. In the example above the value of `i` is increment by one using the following expression: `i++`. The `++` means add 1 to the variable.
+
+Another longer way to write the same thing is: `i = i + 1`. The right hand side of the `=` is always executed first. Initially `i` has the value 0, so `0 + 1` is 1 which is then assigned to `i`. So if `i` is zero, then after the increment it becomes 1. However, we can have larger increments. `i = i + 2` adds 2 to the value of `i` each time through the loop.
+
 
 
