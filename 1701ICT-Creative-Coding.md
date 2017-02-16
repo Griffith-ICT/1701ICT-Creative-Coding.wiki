@@ -17,3 +17,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Some Programming Concepts](Some Programming Concepts)
 
 [p5.js Library](p5.js Library)
+
+[Co-ordinates](Co-ordinates)
