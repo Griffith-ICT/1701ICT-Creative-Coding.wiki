@@ -6,6 +6,8 @@ It is quite common to want a grid of objects. In the following example we are go
         ellipse(x, 46, 55, 55);
     }
 
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Loop%20Positions.png)
+
 Let's look at how we did it. We have decided to call the loop variable `x` since we will be modifying the x co-ordinate of the ellipse. It's initial value is 50, which will be the first `x` value of the ellipse. The `x` value has 100 added to it each time through the loop, this shifts the next ellipse 100 pixels to the right. The result is that `x` will have the following values:
 
     50, 150, 250, 350, 450
