@@ -19,3 +19,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 [p5.js Library](p5.js Library)
 
 [Co-ordinates](Co-ordinates)
+
+[Shapes](Shapes)
