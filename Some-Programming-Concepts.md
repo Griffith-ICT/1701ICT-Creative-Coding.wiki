@@ -37,4 +37,32 @@ setup() and draw() are functions we created (although we have to call them setup
 
 p5.js provides a whole library of functions we can _call_ or _execute_ to do things for us. Last week we looked at the createCanvas() and background() functions which set the canvas size in pixels and set the background colour respectively.
 
-Calling a function is simpler 
+Calling a function is simpler, we simply specify the name of the function, any parameters (in parentheses), and optionally followed by a semicolon:
+
+    background(200, 0, 0);
+
+Note that if there is more than one parameter, they are separated by commas.
+
+The semicolon in JavaScript is actually optional, it will work with or without it. Why is it optional? Some programming languages require it, whilst some don't. JavaScript allows you to work the way you feel most comfortable. It is best to be consistent for readability, either use semicolons throughout, or don't use them at all. 
+
+Function calls are placed on separate lines:
+
+    background(200, 200, 200);
+    background(100, 0, 0);
+
+## Sequence, Selection, Iteration
+
+When learning to program there are three basic concepts: sequence, selection, and iteration. 
+
+Sequence is calling things in order. The above example sets the background colour twice. It will set it to grey first, followed by dark red. Sequence is all about order. I hypothetical example:
+
+    putOnSock();
+    putOnShoe();
+    tieShoeLaces();
+    leaveHouse();
+
+We can see in this example order is important. By simply listing function calls in a certain order will cause them to be executed in that order.
+
+We will discuss selection and iteration later.
+
+
