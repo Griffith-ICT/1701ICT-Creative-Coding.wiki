@@ -24,5 +24,16 @@ Our shapes so far have been filled with white. We can change this using the `fil
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Fill%20Colour.png)
 
+## Alpha
+
+Specifying alpha values allows for transparency. In the following example the pink ellipse is 50% transparent, by specifying an alpha of 128 (50% of 255).
+
+    background(220);
+    fill(255, 255, 255);
+    ellipse(56, 46, 55, 55);
+    fill(255, 100, 100, 128);
+    ellipse(80, 80, 55, 55);
+
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Alpha%20Fill%20Colour.png)
 
 
