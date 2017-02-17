@@ -33,4 +33,7 @@ Welcome to the 1701ICT Creative Coding wiki!
 ### Week 3
 
 [Simple Animation](Simple Animation)
+
+[Selection](Selection)
+
 [Interaction](Interaction)
