@@ -29,3 +29,7 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Using loops](Using loops)
 
 [Nested loops](Nested loops)
+
+### Week 3
+
+[Interaction](Interaction)
