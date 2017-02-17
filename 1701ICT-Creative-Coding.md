@@ -36,4 +36,4 @@ Welcome to the 1701ICT Creative Coding wiki!
 
 [Selection](Selection)
 
-[Interaction](Interaction)
+[Mouse Interaction](Mouse Interaction)
