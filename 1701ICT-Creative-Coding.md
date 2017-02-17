@@ -37,3 +37,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Selection](Selection)
 
 [Mouse Interaction](Mouse Interaction)
+
+[Booleans](Booleans)
