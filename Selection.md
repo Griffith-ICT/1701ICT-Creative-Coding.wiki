@@ -48,3 +48,5 @@ Once the ball returns it now goes off the left edge of the canvas! We can use an
     }
 
 This `if` statement reverts the direction forwards again.
+
+It will now bounce forever!
