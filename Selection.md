@@ -8,3 +8,35 @@ Selection is deciding whether to execute a portion of code or not. When we intro
 
 Most programming languages implement selection with the `if` statement.
 
+Our animation example causes the ellipse to go off the right hand side of the canvas, what if we wanted it to stop at the end of the canvas?
+
+One way to do this would be to only increment the x co-ordinate of the ellipse `if` the x co-ordinate was less than the width of the canvas. For example we could write the following:
+
+    if (x < windowWidth) {
+        x = x + 5;
+    }
+
+The problem here is that `x` represents the centre of the ellipse. So we actually need to stop half the width of the ellipse before the end of the canvas, e.g.:
+
+    if (x < windowWidth - 25) {
+        x = x + 5;
+    }
+
+## Bouncing Ball
+
+We can go a step further and change the direction of the ball once it hits the edge. To do this we need to store the direction in a separate variable and change it when we hit the edge:
+
+    var x = 50;
+    var direction = 5;
+    function draw() {
+      background(100);
+      ellipse(x, 100, 50, 50);
+      x = x + direction;
+      if (x > windowWidth - 25) {
+      	direction = -5;
+      }
+    }
+
+You can see an example [here](https://www.openprocessing.org/sketch/407331).
+
+
