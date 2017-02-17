@@ -12,6 +12,19 @@ Let's start with an example that doesn't clear the background.
 
 In this example we are going to move a circle across the scene to the right without clearing the background.
 
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Animated%20ellipse.png)
+
 You can see the example [here](https://www.openprocessing.org/sketch/407325).
 
- 
+    var x = 50;
+    function draw() {
+      ellipse(x, 100, 50, 50);
+      x++;
+    }
+
+In this example we have created a variable to represent the `x` co-ordinate of the ellipse. Each time the ellipse is drawn we increment the x co-ordinate by 1 with `x++`. The `draw()` function is called 60 times per second, so the ellipse will move 60 pixels per second.
+
+Because we don't clear the background, we see all of the previous ellipses. We can increase how far the ellipse moves per draw(). Instead of incrementing by 1, we can increment by 5, using `x = x + 5`, which makes the ellipse move faster.
+
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Animated%20Ellipse%20Faster.png)
+
