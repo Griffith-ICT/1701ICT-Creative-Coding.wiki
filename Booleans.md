@@ -42,3 +42,14 @@ The order of execution for `for` loops is:
 3. Execute the body
 4. Increment (e.g. `i++`)
 
+## Relational operators
+
+Here is a list of most of the relational operators supported by JavaScript
+
+* `<` - Less than
+* `<=` - Less than or equal to
+* `>` - Greater than
+* `>=` - Greater than or equal to
+* `==` - Equal to
+* `!=` - Not equal to
+
