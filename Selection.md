@@ -40,3 +40,11 @@ We can go a step further and change the direction of the ball once it hits the e
 You can see an example [here](https://www.openprocessing.org/sketch/407331).
 
 Note how our `if` statement changed. We now want to know if the `x` co-ordinate is _greater than_ (not less than) the `windowWidth` less half the width of the ellipse.
+
+Once the ball returns it now goes off the left edge of the canvas! We can use another if statement to make it bounce on the left edge:
+
+    if (x < 25) {
+        direction = 5;
+    }
+
+This `if` statement reverts the direction forwards again.
