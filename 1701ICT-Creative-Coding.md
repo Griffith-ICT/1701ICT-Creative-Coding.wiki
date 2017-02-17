@@ -56,6 +56,10 @@ Web Services
 
 JSON
 
+Data types
+
+Working with strings
+
 ### Week 6
 
 blendMode()
@@ -64,10 +68,20 @@ Random numbers
 
 Maths
 
+while loops
+
 ### Week 7
 
 3D graphics
 
 Transforms
 
+### Week 8
 
+Writing your own functions
+
+Parameters
+
+Return values
+
+Scope
