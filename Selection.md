@@ -39,4 +39,4 @@ We can go a step further and change the direction of the ball once it hits the e
 
 You can see an example [here](https://www.openprocessing.org/sketch/407331).
 
-
+Note how our `if` statement changed. We now want to know if the `x` co-ordinate is _greater than_ (not less than) the `windowWidth` less half the width of the ellipse.
