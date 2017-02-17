@@ -41,3 +41,33 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Booleans](Booleans)
 
 [Event handling](Event handling)
+
+### Week 4
+
+Working with images, video, and sound
+
+Making a simple game
+
+### Week 5
+
+Accessing Data
+
+Web Services
+
+JSON
+
+### Week 6
+
+blendMode()
+
+Random numbers
+
+Maths
+
+### Week 7
+
+3D graphics
+
+Transforms
+
+
