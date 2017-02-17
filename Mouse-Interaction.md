@@ -17,7 +17,7 @@ We are going to look at the following mouse variables:
 
 * `mouseX` - x co-ordinate location of the mouse in the canvas
 * `mouseY` - y co-ordinate location of the mouse in the canvas
-* mouseIsPressed - true if the mouse is pressed, false otherwise
+* `mouseIsPressed` - true if the mouse is pressed, false otherwise
 
 ## `mouseX` and `mouseY`
 
@@ -59,3 +59,29 @@ Alternatively we can change the colour of the ellipse:
 Note that I needed to use the variable `r` instead of `red` as `red` is already used by the system.
 
 Note also that the code looks very similar to our bounce code. When performing frame based animation you will see this type of code commonly, where a variable _bounces_ between two variables. The proper term is _linear interpolation_.
+
+## `mouseIsPressed`
+
+We can change the previous code so that it only rotates between colours `if` the mouse is pressed!
+
+mouseIsPressed has the value `true` when the mouse is pressed and `false` otherwise. Most programming languages, including JavaScript have the values `true` and `false`. These are known as `boolean` values and we will cover them more later.
+
+    var r = 0;
+    var direction = 1;
+    function draw() {
+      fill(r, 100, 100);
+      ellipse(mouseX, mouseY, 20, 20);
+      if (mouseIsPressed) {
+        r = r + direction;
+      }
+      if (r >= 255) {
+        direction = -1;
+      }
+      if (r <= 0) {
+        direction = 1;
+      }
+    }
+
+You can see the example running [here](https://www.openprocessing.org/sketch/407342).
+
+More on [booleans](Booleans).
