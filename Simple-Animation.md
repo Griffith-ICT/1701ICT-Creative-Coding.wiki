@@ -28,3 +28,13 @@ Because we don't clear the background, we see all of the previous ellipses. We c
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Animated%20Ellipse%20Faster.png)
 
+## Moving
+
+We can change our drawing of an ellipse to moving the ellipse by clearing the background for every frame drawn. 
+
+    var x = 50;
+    function draw() {
+      background(100);
+      ellipse(x, 100, 50, 50);
+      x = x + 5;
+    }
