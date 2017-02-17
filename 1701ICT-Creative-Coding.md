@@ -85,3 +85,22 @@ Parameters
 Return values
 
 Scope
+
+### Week 9
+
+More complex animations
+
+Interpolating values
+
+Trajectories
+
+Particle systems
+
+### Week 10
+
+Integrating p5.js into a web page
+
+Accessing web elements from p5.js
+
+Working with JavaScript outside of p5.js
+
