@@ -39,3 +39,5 @@ Welcome to the 1701ICT Creative Coding wiki!
 [Mouse Interaction](Mouse Interaction)
 
 [Booleans](Booleans)
+
+[Event handling](Event handling)
