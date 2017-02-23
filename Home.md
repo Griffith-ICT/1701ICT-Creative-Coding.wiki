@@ -35,6 +35,8 @@
 
 [Iteration](Iteration)
 
+* For loop, variables, initialisation, comparison, increment
+
 [Using loops](Using loops)
 
 [Nested loops](Nested loops)
