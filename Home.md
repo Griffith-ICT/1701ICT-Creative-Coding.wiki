@@ -32,6 +32,8 @@
 
 [Colour](Colour)
 
+* Colour modes, fill colour, stroke colour, alpha
+
 [Iteration](Iteration)
 
 [Using loops](Using loops)
