@@ -22,7 +22,7 @@
 
 [Co-ordinates](Co-ordinates)
 
-[Shapes](Shapes)
+[Shapes](Shapes) - Rectangle, Line, Triangle, Point, Arc
 
 [Colour](Colour)
 
