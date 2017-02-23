@@ -6,7 +6,7 @@ RGB: Red, Green, Blue
 
 HSB: Hue, Saturation, Brightness
 
-By default the colour mode is RGB, however it can be changed using the `colorMode()` function to HSB, e.g.:
+By default the colour mode is RGB, however it can be changed using the [`colorMode()`](https://p5js.org/reference/#/p5/colorMode) function to HSB, e.g.:
 
     colorMode(HSB);
 
