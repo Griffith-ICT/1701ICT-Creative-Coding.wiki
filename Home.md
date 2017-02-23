@@ -32,6 +32,8 @@
 
 [Nested loops](Nested loops)
 
+**[Workshop 2](Workshop 2)**
+
 ### Week 3
 
 [Simple Animation](Simple Animation)
