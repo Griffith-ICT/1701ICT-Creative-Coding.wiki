@@ -16,13 +16,19 @@
 
 ### Week 2
 
-[Some Programming Concepts](Some Programming Concepts) - Syntax, Functions, (Sequence, Selection, Iteration)
+[Some Programming Concepts](Some Programming Concepts) 
 
-[p5.js Library](p5.js Library) - Drawing shapes
+* Syntax, Functions, (Sequence, Selection, Iteration)
+
+[p5.js Library](p5.js Library) 
+
+* Drawing shapes
 
 [Co-ordinates](Co-ordinates)
 
-[Shapes](Shapes) - Rectangle, Line, Triangle, Point, Arc
+[Shapes](Shapes) 
+
+* Rectangle, Line, Triangle, Point, Arc
 
 [Colour](Colour)
 
