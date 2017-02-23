@@ -39,7 +39,11 @@
 
 [Using loops](Using loops)
 
+* Laying out shapes
+
 [Nested loops](Nested loops)
+
+* Grid layout
 
 **[Workshop 2](Workshop 2)**
 
