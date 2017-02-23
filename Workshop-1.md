@@ -10,6 +10,10 @@ In groups of 2-4 students discuss an idea each for an application in each of the
 
 Create an account on the p5.js Web Editor following the instructions in the [Getting Started](Getting started with p5.js) page. Also following the instructions try changing the size of the canvas and the background colour.
 
+# p5.js examples
+
+Have a look through the [p5.js examples](https://p5js.org/examples/). Which is your favourite?
+
 # p5.js reference
 
 Check out the [p5.js reference page](https://p5js.org/reference/).
