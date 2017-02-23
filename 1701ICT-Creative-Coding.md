@@ -12,6 +12,8 @@ Welcome to the 1701ICT Creative Coding wiki!
 - [Understanding p5.js](Understanding p5.js)
 - [p5.js examples](p5.js examples)
 
+[Workshop 1](Workshop 1)
+
 ### Week 2
 
 [Some Programming Concepts](Some Programming Concepts)
