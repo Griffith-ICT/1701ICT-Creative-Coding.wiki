@@ -17,7 +17,6 @@
 ### Week 2
 
 [Some Programming Concepts](Some Programming Concepts) 
-
 * Syntax, Functions, (Sequence, Selection, Iteration)
 
 [p5.js Library](p5.js Library) 
