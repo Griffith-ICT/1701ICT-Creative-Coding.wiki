@@ -1,4 +1,4 @@
-Welcome to the 1701ICT Creative Coding wiki!
+# 1701ICT Creative Coding
 
 ### Week 1
 
