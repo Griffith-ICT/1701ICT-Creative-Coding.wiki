@@ -46,7 +46,7 @@
 
 - [Event handling](Event handling)
 
-- **<Workshop 3>**
+- **[Workshop 3](Workshop 3)**
 
 ### Week 4
 
