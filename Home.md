@@ -2,15 +2,15 @@
 
 ### Week 1
 
-[Course Plan](Course Plan)
-- [Assessments](Assessments)
-- [A short history of procedural art](A short history of procedural art)
-- [Interaction](Interaction)
+- [Course Plan](Course Plan)
+ - [Assessments](Assessments)
+ - [A short history of procedural art](A short history of procedural art)
+ - [Interaction](Interaction)
 
-[p5.js Introduction](p5.js Introduction)
-- [Getting Started with p5.js](Getting Started with p5.js)
-- [Understanding p5.js](Understanding p5.js)
-- [p5.js examples](p5.js examples)
+- [p5.js Introduction](p5.js Introduction)
+ - [Getting Started with p5.js](Getting Started with p5.js)
+ - [Understanding p5.js](Understanding p5.js)
+ - [p5.js examples](p5.js examples)
 
 **[Workshop 1](Workshop 1)**
 
