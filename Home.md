@@ -36,15 +36,17 @@
 
 ### Week 3
 
-[Simple Animation](Simple Animation)
+- [Simple Animation](Simple Animation)
 
-[Selection](Selection)
+- [Selection](Selection)
 
-[Mouse Interaction](Mouse Interaction)
+- [Mouse Interaction](Mouse Interaction)
 
-[Booleans](Booleans)
+- [Booleans](Booleans)
 
-[Event handling](Event handling)
+- [Event handling](Event handling)
+
+- **<Workshop 3>**
 
 ### Week 4
 
