@@ -1,4 +1,4 @@
-# Exercise 1 (0.5 marks)
+# Exercise 1 (0.25 marks)
 
 Draw an ellipse by adding the following code to the `draw()` function:
 
@@ -10,7 +10,7 @@ x: 50 pixels
 
 y: 50 pixels
 
-# Exercise 2 (0.5 marks)
+# Exercise 2 (0.25 marks)
 
 Draw a rectangle at the (x,y) co-ordinates (100,100) with a width of 60 pixels and a height of 30 pixels.
 
@@ -22,5 +22,7 @@ Use the `fill()` function to change the colour of the ellipse to pink and the co
 
 Draw the other shapes of line and triangle at any location and size as long as they don't overlap the ellipse and rectangle and each other.
 
+# Exercise 5 (0.5 marks)
 
+Draw five diagonal lines using a for loop. Start the top left of the line at (50,50) and the bottom right of the line at (100, 100). The lines will have a vertical spacing of 5 pixels between each.
 
