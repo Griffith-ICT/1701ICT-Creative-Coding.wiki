@@ -16,34 +16,21 @@
 
 ### Week 2
 
-- [Some Programming Concepts](Some Programming Concepts) 
- * Syntax, Functions, (Sequence, Selection, Iteration)
+- [Some Programming Concepts](Some Programming Concepts) - Syntax, Functions, (Sequence, Selection, Iteration)
 
-- [p5.js Library](p5.js Library) 
-
- * Drawing shapes
+- [p5.js Library](p5.js Library) - Drawing shapes
 
 - [Co-ordinates](Co-ordinates)
 
-- [Shapes](Shapes) 
+- [Shapes](Shapes) - Rectangle, Line, Triangle, Point, Arc
 
- * Rectangle, Line, Triangle, Point, Arc
+- [Colour](Colour) - Colour modes, fill colour, stroke colour, alpha
 
-- [Colour](Colour)
+- [Iteration](Iteration) - For loop, variables, initialisation, comparison, increment
 
- * Colour modes, fill colour, stroke colour, alpha
+- [Using loops](Using loops) - Laying out shapes
 
-- [Iteration](Iteration)
-
- * For loop, variables, initialisation, comparison, increment
-
-- [Using loops](Using loops)
-
- * Laying out shapes
-
-- [Nested loops](Nested loops)
-
- * Grid layout
+- [Nested loops](Nested loops) - Grid layout
 
 - **[Workshop 2](Workshop 2)**
 
