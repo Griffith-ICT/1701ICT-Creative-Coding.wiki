@@ -35,3 +35,17 @@ Write the code to reproduce this:
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Lab%202%20-%206.png)
 
 Hint: There is an alpha change
+
+[] (Solution:
+function setup() { 
+  createCanvas(600, 600);
+} 
+function draw() { 
+  background(100, 100, 255);
+  for (var i = 0; i < 5; i++) {
+    var pixels = i * 120;
+    fill(100, 255, 100, 50 + i * 30);
+  	rect(20 + pixels,20,75,75, 20);
+  }
+}
+)
