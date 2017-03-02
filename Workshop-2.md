@@ -26,3 +26,4 @@ Draw the other shapes of line and triangle at any location and size as long as t
 
 Draw five diagonal lines using a for loop. Start the top left of the line at (50,50) and the bottom right of the line at (100, 100). The lines will have a vertical spacing of 5 pixels between each.
 
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Lab%202%20-%205.png)
