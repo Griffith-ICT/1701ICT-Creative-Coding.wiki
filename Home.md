@@ -23,15 +23,15 @@
 
  * Drawing shapes
 
- - [Co-ordinates](Co-ordinates)
+- [Co-ordinates](Co-ordinates)
 
- - [Shapes](Shapes) 
+- [Shapes](Shapes) 
 
-  * Rectangle, Line, Triangle, Point, Arc
+ * Rectangle, Line, Triangle, Point, Arc
 
- - [Colour](Colour)
+- [Colour](Colour)
 
-  * Colour modes, fill colour, stroke colour, alpha
+ * Colour modes, fill colour, stroke colour, alpha
 
 - [Iteration](Iteration)
 
