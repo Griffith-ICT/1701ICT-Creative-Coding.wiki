@@ -12,22 +12,22 @@
  - [Understanding p5.js](Understanding p5.js)
  - [p5.js examples](p5.js examples)
 
-**[Workshop 1](Workshop 1)**
+- **[Workshop 1](Workshop 1)**
 
 ### Week 2
 
-[Some Programming Concepts](Some Programming Concepts) 
-* Syntax, Functions, (Sequence, Selection, Iteration)
+- [Some Programming Concepts](Some Programming Concepts) 
+ * Syntax, Functions, (Sequence, Selection, Iteration)
 
-[p5.js Library](p5.js Library) 
+- [p5.js Library](p5.js Library) 
 
-* Drawing shapes
+ * Drawing shapes
 
-[Co-ordinates](Co-ordinates)
+- [Co-ordinates](Co-ordinates)
 
-[Shapes](Shapes) 
+- [Shapes](Shapes) 
 
-* Rectangle, Line, Triangle, Point, Arc
+ * Rectangle, Line, Triangle, Point, Arc
 
 [Colour](Colour)
 
