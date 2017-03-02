@@ -29,23 +29,23 @@
 
  * Rectangle, Line, Triangle, Point, Arc
 
-[Colour](Colour)
+- [Colour](Colour)
 
-* Colour modes, fill colour, stroke colour, alpha
+ * Colour modes, fill colour, stroke colour, alpha
 
-[Iteration](Iteration)
+- [Iteration](Iteration)
 
-* For loop, variables, initialisation, comparison, increment
+ * For loop, variables, initialisation, comparison, increment
 
-[Using loops](Using loops)
+- [Using loops](Using loops)
 
-* Laying out shapes
+ * Laying out shapes
 
-[Nested loops](Nested loops)
+- [Nested loops](Nested loops)
 
-* Grid layout
+ * Grid layout
 
-**[Workshop 2](Workshop 2)**
+- **[Workshop 2](Workshop 2)**
 
 ### Week 3
 
