@@ -2,7 +2,7 @@
 
 ### Week 1
 
-- [Course Plan](Course Plan)
+- [[Course Plan]]
  - [Assessments](Assessments)
  - [A short history of procedural art](A short history of procedural art)
  - [Interaction](Interaction)
