@@ -50,9 +50,11 @@
 
 ### Week 4
 
-Working with images, video, and sound
+* [[Working with images]]
 
-Making a simple game
+* [[Making a simple game]]
+
+* [[Workshop 4]]
 
 ### Week 5
 
