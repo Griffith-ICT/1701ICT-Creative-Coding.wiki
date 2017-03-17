@@ -38,3 +38,5 @@ We can change our drawing of an ellipse to moving the ellipse by clearing the ba
       ellipse(x, 100, 50, 50);
       x = x + 5;
     }
+
+Next: [[Selection]]
