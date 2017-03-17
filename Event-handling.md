@@ -19,5 +19,5 @@ p5.js makes event handling simpler than when using JavaScript and HTML. There ar
 * mouseClicked()
 * mouseWheel()
 
-
+Next: [[Workshop 3]]
 
