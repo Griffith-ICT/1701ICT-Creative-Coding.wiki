@@ -20,6 +20,10 @@ We can upload our image file directly into the project folder however it is best
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Add%20folder%20images.png)
 
+Now click on the arrow next to the newly created `images` directory and select `Add file`:
+
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Add%20file.png)
+
 
 
 
