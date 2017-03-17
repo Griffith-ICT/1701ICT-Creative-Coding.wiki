@@ -3,50 +3,50 @@
 ### Week 1
 
 - [[Course Plan]]
- - [Assessments](Assessments)
- - [A short history of procedural art](A short history of procedural art)
- - [Interaction](Interaction)
+ - [[Assessments]]
+ - [[A short history of procedural art]]
+ - [[Interaction]]
 
-- [p5.js Introduction](p5.js Introduction)
- - [Getting Started with p5.js](Getting Started with p5.js)
- - [Understanding p5.js](Understanding p5.js)
- - [p5.js examples](p5.js examples)
+- [[p5.js Introduction]]
+ - [[Getting Started with p5.js]]
+ - [[Understanding p5.js]]
+ - [[p5.js examples]]
 
-- **[Workshop 1](Workshop 1)**
+- **[[Workshop 1]]**
 
 ### Week 2
 
-- [Some Programming Concepts](Some Programming Concepts) - Syntax, Functions, (Sequence, Selection, Iteration)
+- [[Some Programming Concepts]] - Syntax, Functions, (Sequence, Selection, Iteration)
 
-- [p5.js Library](p5.js Library) - Drawing shapes
+- [[p5.js Library]] - Drawing shapes
 
-- [Co-ordinates](Co-ordinates)
+- [[Co-ordinates]]
 
-- [Shapes](Shapes) - Rectangle, Line, Triangle, Point, Arc
+- [[Shapes]] - Rectangle, Line, Triangle, Point, Arc
 
-- [Colour](Colour) - Colour modes, fill colour, stroke colour, alpha
+- [[Colour]]) - Colour modes, fill colour, stroke colour, alpha
 
-- [Iteration](Iteration) - For loop, variables, initialisation, comparison, increment
+- [[Iteration]] - For loop, variables, initialisation, comparison, increment
 
-- [Using loops](Using loops) - Laying out shapes
+- [[Using loops]] - Laying out shapes
 
-- [Nested loops](Nested loops) - Grid layout
+- [[Nested loops]] - Grid layout
 
-- **[Workshop 2](Workshop 2)**
+- **[[Workshop 2]]**
 
 ### Week 3
 
-- [Simple Animation](Simple Animation)
+- [[Simple Animation]]
 
-- [Selection](Selection)
+- [[Selection]]
 
-- [Mouse Interaction](Mouse Interaction)
+- [[Mouse Interaction]]
 
-- [Booleans](Booleans)
+- [[Booleans]]
 
-- [Event handling](Event handling)
+- [[Event handling]]
 
-- **[Workshop 3](Workshop 3)**
+- **[[Workshop 3]]**
 
 ### Week 4
 
