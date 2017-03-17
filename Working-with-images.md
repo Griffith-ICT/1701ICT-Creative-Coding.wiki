@@ -32,12 +32,17 @@ Your uploaded file should now appear in the project (in this case `robot.jpg`):
 
 # 2. Load the image
 
-Loading the image is simple just call the `loadImage()` function with the path to the image file. It will return an image object containing the image data which will need to be stored in a variable that we can access later.
+Loading the image is simple just call the `loadImage()` function with the path to the image file. It will return an image object containing the image data which will need to be stored in a variable that we can access later, e.g.:
 
+  var img;
 
+  void setup() {
+    img = loadImage("images/robot.jpg");
+  }
+
+We should load our images in setup because we only want to do it once (unless the image is dynamically loaded). We then assign it to the image variable.
 
 ## A note on variable scope
-
 
 
 
