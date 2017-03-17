@@ -84,4 +84,4 @@ mouseIsPressed has the value `true` when the mouse is pressed and `false` otherw
 
 You can see the example running [here](https://www.openprocessing.org/sketch/407342).
 
-More on [booleans](Booleans).
+Next: [[Booleans]]
