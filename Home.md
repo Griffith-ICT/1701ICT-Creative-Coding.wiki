@@ -54,7 +54,7 @@
 
 * [[Making a simple game]]
 
-* [[Workshop 4]]
+* **[[Workshop 4]]**
 
 ### Week 5
 
