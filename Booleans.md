@@ -54,3 +54,5 @@ Here is a list of most of the relational operators supported by JavaScript
 * `!=` - Not equal to
 
 You can use these in `if` statements and `for` loops.
+
+Next: [[Event Handling]]
