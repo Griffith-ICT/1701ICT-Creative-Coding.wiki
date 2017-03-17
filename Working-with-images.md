@@ -10,7 +10,7 @@ Images consist of data containing the colour information of every pixel. We need
 
 ## Where is the image located?
 
-p5.js allows the image to be located into locations:
+p5.js allows the image to be located in two locations:
 
 * absolute path
 * relative path
