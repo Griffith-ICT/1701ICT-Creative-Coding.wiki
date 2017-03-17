@@ -8,7 +8,11 @@ Drawing images is similar to drawing shapes. However there are a few extra steps
 
 Images consist of data containing the colour information of every pixel. We need to load the pixel data first before we can display it. 
 
-## Where is the image located?
+But before that we need to make sure the image is in our project, similar to how we would place an image in our `images` directory in a HTML web page project.
+
+In the [p5.js web editor](https://alpha.editor.p5js.org) we can see the files in our project by clicking on the `>` in the top left of the project. You should see the following files:
+
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Project%20listing.png)
 
 
 
