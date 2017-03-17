@@ -24,7 +24,7 @@
 
 - [[Shapes]] - Rectangle, Line, Triangle, Point, Arc
 
-- [[Colour]]) - Colour modes, fill colour, stroke colour, alpha
+- [[Colour]] - Colour modes, fill colour, stroke colour, alpha
 
 - [[Iteration]] - For loop, variables, initialisation, comparison, increment
 
