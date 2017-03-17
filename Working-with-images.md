@@ -24,6 +24,10 @@ Now click on the arrow next to the newly created `images` directory and select `
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Add%20file.png)
 
+We will use the option to add files using drag and drop:
+
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Add%20file%20drop.png)
+
 
 
 
