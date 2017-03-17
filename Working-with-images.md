@@ -32,6 +32,13 @@ Your uploaded file should now appear in the project (in this case `robot.jpg`):
 
 # 2. Load the image
 
+Loading the image is simple just call the `loadImage()` function with the path to the image file. It will return an image object containing the image data which will need to be stored in a variable that we can access later.
+
+
+
+## A note on variable scope
+
+
 
 
 
