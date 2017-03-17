@@ -14,5 +14,9 @@ In the [p5.js web editor](https://alpha.editor.p5js.org) we can see the files in
 
 ![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Project%20listing.png)
 
+We can upload our image file directly into the project folder however it is best to keep images together, so create a new folder called `images`, by selecting the arrow to the right of the `project-folder` and selecting `Add Folder`.
+
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Add%20folder.png)
+
 
 
