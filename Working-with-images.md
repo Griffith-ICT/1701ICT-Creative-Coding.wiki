@@ -30,7 +30,9 @@ We will use the option to add files using drag and drop:
 
 Your uploaded file should now appear in the project (in this case `robot.jpg`):
 
-https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Image%20file%20uploaded.png
+![](https://github.com/Griffith-ICT/1701ICT-Creative-Coding/blob/master/Screenshots/Image%20file%20uploaded.png)
+
+
 
 
 
