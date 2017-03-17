@@ -36,7 +36,7 @@ Write the code to reproduce this:
 
 Hint: There is an alpha change
 
-[] (Solution:
+<!-- Solution:
 function setup() { 
   createCanvas(600, 600);
 } 
@@ -48,4 +48,4 @@ function draw() {
   	rect(20 + pixels,20,75,75, 20);
   }
 }
-)
+-->
