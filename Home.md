@@ -80,6 +80,8 @@
 
 ### Week 6
 
+* [[Potpourri]]
+
 Accessing Data
 
 Web Services
