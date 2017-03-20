@@ -19,5 +19,5 @@ We now need to animate the targets each frame in the `draw()` function by adding
       targetY[i] += targetDY[i];
     }
 
-The targets ultimately disappear off the edge of the screen so we can add the bounce code from week 2.
+The targets ultimately disappear off the edge of the screen so we can add the bounce code from [week 3](Selection).
 
