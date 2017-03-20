@@ -70,7 +70,11 @@
 
 * [[Looping through arrays]]
 
-* [[Workshop 5]]
+* [[Animating multiple objects]]
+
+* [[Object mouse interaction]]
+
+* **[[Workshop 5]]**
 
 
 Accessing Data
