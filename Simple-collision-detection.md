@@ -34,3 +34,11 @@ We can rewrite our calculations as:
     var dx = Math.abs(robotX - targetX);
     var dy = Math.abs(robotY - targetY);
 
+Note that it is also possible to perform an absolute calculation manually using the logic that if a negative value is encountered then make it positive, e.g.:
+
+    if (dx < 0) {
+      dx = -dx;
+    }
+
+But generally `Math.abs()` is used because it is shorter.
+
