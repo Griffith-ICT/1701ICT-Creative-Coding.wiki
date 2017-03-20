@@ -27,8 +27,10 @@ For now we are going to have just one object on the screen: the robot. We will n
 We need to draw all of our game objects on the canvas. We will just draw the robot at this stage:
 
     function draw() {
-      image(img, robotX, robotY);
+      image(img, robotX - img.width / 2, robotY - img.height / 2);
     }
+
+We subtract half the width and height of the image from the x and y co-ordinates so that the robot image is centred over the x and y co-ordinates. Recall that the `image()` function parameters indicate the top-left of the image, not the centre.
 
 # Move the robot
 
