@@ -48,7 +48,7 @@
 
 - **[[Workshop 3]]**
 
-### Week 4 - Images, Keyboard, and Text
+### Week 4 - A simple game
 
 * [[Working with images]]
 
