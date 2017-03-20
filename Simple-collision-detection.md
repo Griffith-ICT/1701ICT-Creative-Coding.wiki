@@ -66,10 +66,10 @@ Here is a simple example of a game where when the robot overlaps the ellipse the
 	  // Displays the image at point (0, height/2) at half size
 	  image(img, robotX - img.width / 2, robotY - img.height / 2);
 
-          // Draw the target as an ellipse
+	  // Draw the target as an ellipse
 	  ellipse(targetX, targetY, 40, 40);
 
-          // Some debugging
+	  // Some debugging
 	  text("x: " + robotX, 5, 15);
 	  text("y: " + robotY, 5, 30);
 	}
@@ -88,9 +88,11 @@ Here is a simple example of a game where when the robot overlaps the ellipse the
 	    robotY += 5;
 	  }
 	  
+	  // How far is the robot from the target?
 	  var dx = Math.abs(robotX - targetX);
 	  var dy = Math.abs(robotY - targetY);
 	  
+	  // If less than 20 pixels on both axes then move the target
 	  if (dx < 20 && dy < 20) {
 	    targetX = 300;
 	    targetY = 300;
