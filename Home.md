@@ -48,13 +48,19 @@
 
 - **[[Workshop 3]]**
 
-### Week 4 - Images and Games
+### Week 4 - Images, Keyboard, and Text
 
 * [[Working with images]]
 
 * [[Keyboard event handling]]
 
 * [[Making a simple game]]
+
+* [[Drawing text]]
+
+* [[Simple collision detection]]
+
+* [[Random numbers]]
 
 * **[[Workshop 4]]**
 
