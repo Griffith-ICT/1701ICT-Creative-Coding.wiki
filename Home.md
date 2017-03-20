@@ -76,6 +76,7 @@
 
 * **[[Workshop 5]]**
 
+### Week 6
 
 Accessing Data
 
@@ -86,8 +87,6 @@ JSON
 Data types
 
 Working with strings
-
-### Week 6
 
 blendMode()
 
