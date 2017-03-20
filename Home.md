@@ -64,7 +64,7 @@
 
 * **[[Workshop 4]]**
 
-### Week 5 - Multiple objects
+### Week 5 - Multiple objects, sound
 
 * [[Arrays]]
 
@@ -73,6 +73,8 @@
 * [[Animating multiple objects]]
 
 * [[Object mouse interaction]]
+
+* [[Sound]]
 
 * **[[Workshop 5]]**
 
