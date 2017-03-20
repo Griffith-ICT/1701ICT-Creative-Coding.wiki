@@ -44,7 +44,17 @@ We should load our images in setup because we only want to do it once (unless th
 
 ## A note on variable scope
 
+We define a variable using the `var` keyword. But where can it be accessed? If a variable is defined in a function it can only be used in that function. For example, we can re-write the above example to have the variable `img` defined in the `setup()` function:
 
+    void setup() {
+      var img = loadImage("images/robot.jpg");
+    }
+
+However, the img variable now only exists in the function it was defined, it can't be accessed in other functions. This is a problem if we want to draw the image later in the `draw()` function. The bounds on where a variable can be accessed is known as the variable's _scope_. 
+
+To allow a variable to be accessed in multiple functions it must be declared globally, i.e. outside of any functions, at the top level of the source file. In the example in the previous section we defined the `img` variable outside the `setup()` function so that we can access the loaded image in the `draw()` function.
+
+It is quite common to have a list of variables at the top of your source file which are _global_ variables, and used throughout the program. Global variables are a form of data sharing, i.e. sharing data between functions. Global variables are not always the most elegant solution as you can end up with a mass of global variables at the top of the file. Later in the course we will look at a more elegant method of sharing data through passing parameters.
 
 
 
