@@ -2,8 +2,8 @@ Arrays and loops go hand-in-hand. Arrays have multiple values at sequential indi
 
 The following example uses a loop to generate an array index so that we can assign random locations to all of our targets.
 
-    var targetX = array(20);
-    var targetY = array(20);
+    var targetX = new Array(20);
+    var targetY = new Array(20);
 
     var setup() {
       for (var i = 0; i < targetX.length; i++) {
