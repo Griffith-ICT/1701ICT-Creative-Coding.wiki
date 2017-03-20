@@ -47,10 +47,10 @@ But generally `Math.abs()` is used because it is shorter.
 Here is a simple example of a game where when the robot overlaps the ellipse the ellipse moves. Note that the robot and ellipse always start in the same positions, and the ellipse only moves once to a new position.
 
 
-	var img;  // Declare variable 'img'.
-	var robotX;
+	var img;  // Robot image
+	var robotX; // Robot x and y co-ordinates (centre of the robot image)
 	var robotY;
-	var targetX = 100;
+	var targetX = 100; // Ellipse x and y co-ordinates
 	var targetY = 20;
 
 	function setup() {
@@ -62,12 +62,14 @@ Here is a simple example of a game where when the robot overlaps the ellipse the
 
 	function draw() {
 	  background('white');
-	  // Displays the image at its actual size at point (0,0)
-	  //image(img, 0, 0);
+
 	  // Displays the image at point (0, height/2) at half size
 	  image(img, robotX - img.width / 2, robotY - img.height / 2);
 
+          // Draw the target as an ellipse
 	  ellipse(targetX, targetY, 40, 40);
+
+          // Some debugging
 	  text("x: " + robotX, 5, 15);
 	  text("y: " + robotY, 5, 30);
 	}
