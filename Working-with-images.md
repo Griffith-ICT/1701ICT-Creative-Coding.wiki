@@ -56,5 +56,14 @@ To allow a variable to be accessed in multiple functions it must be declared glo
 
 It is quite common to have a list of variables at the top of your source file which are _global_ variables, and used throughout the program. Global variables are a form of data sharing, i.e. sharing data between functions. Global variables are not always the most elegant solution as you can end up with a mass of global variables at the top of the file. Later in the course we will look at a more elegant method of sharing data through passing parameters.
 
+# 3. Draw the image
+
+Use the `image()` function to draw the image onto the canvas in the `draw()` function:
+
+    function draw() {
+      image(img, 50, 50);
+    }
+
+In this example we are drawing the loaded image at the location (50, 50). There are some more options on the `image()` function which you can read about in the [reference](https://p5js.org/reference/#/p5/image).
 
 
