@@ -22,4 +22,17 @@ We can also use a loop to draw all of the targets:
       }      
     }
 
+We will also need to update the collision detection code to detect collisions with all of the targets and reposition any collisions.
+
+    for (var i = 0; i < targetX.length; i++) {
+      var dx = Math.abs(robotX - targetX[i]);
+      var dy = Math.abs(robotY - targetY[i]);
+
+      if (dx < 20 && dy < 20) {
+        targetX[i] = random(width);
+        targetY[i] = random(height);
+        score++;
+      }
+    }
+
 We could use additional arrays to store the size and colour of the targets allowing each target to be more individual.
