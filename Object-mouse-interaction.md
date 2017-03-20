@@ -12,9 +12,10 @@ To detect if a target is clicked we need to check all of the targets in the mous
 
     function mouseClicked() {
       for (var i = 0; i < targetX.length; i++) {
-        if (mouseX > targetX[i] && mouseX < targetX[i] + 40 && mouseY > targetY[i] && mouseY < targetY[i]) {
+        if (mouseX > targetX[i] - 20 && mouseX < targetX[i] + 20 && mouseY > targetY[i] - 20 && mouseY < targetY[i] + 20) {
           // Clicked
         }
       }
     }
 
+Note: we need to `- 20` and `+ 20` as the ellipse are drawn centred.
