@@ -13,4 +13,6 @@ We can now randomly move our target each time there is a collision:
     targetX = random(width);
     targetY = random(height);
 
+We could now start both the robot and targets at random locations.
+
 Perhaps we could also keep track of a score each time there is a collision and display on the screen?
