@@ -64,7 +64,14 @@
 
 * **[[Workshop 4]]**
 
-### Week 5
+### Week 5 - Multiple objects
+
+* [[Arrays]]
+
+* [[Looping through arrays]]
+
+* [[Workshop 5]]
+
 
 Accessing Data
 
