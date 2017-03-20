@@ -23,3 +23,7 @@ We can insert this directly into our `text()` call:
       text("x: " + robotX, 5, 15);
       text("y: " + robotY, 5, 30);
     }
+
+# Debugging
+
+Drawing text on the screen can be useful for debugging. If the program isn't operating as expected you can draw values of variables to get an insight as to what is happening in a program.
