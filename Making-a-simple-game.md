@@ -14,8 +14,13 @@ A game must store its state, generally in global variables, so that we can acces
 
 For now we are going to have just one object on the screen: the robot. We will need to know the robot's x and y location. Therefore we will have two variables, which will default to the centre of the canvas:
 
-    var robotX = width / 2;
-    var robotY = height / 2;
+    var robotX;
+    var robotY;
+
+    function setup() {
+      robotX = width / 2;
+      robotY = height / 2;
+    }
 
 # Drawing the canvas
 
