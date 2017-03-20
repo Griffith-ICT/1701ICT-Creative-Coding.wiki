@@ -1,6 +1,6 @@
 # 1701ICT Creative Coding
 
-### Week 1
+### Week 1 - Introduction
 
 - [[Course Plan]]
  - [[Assessments]]
@@ -14,7 +14,7 @@
 
 - **[[Workshop 1]]**
 
-### Week 2
+### Week 2 - Drawing with p5.js
 
 - [[Some Programming Concepts]] - Syntax, Functions, (Sequence, Selection, Iteration)
 
@@ -34,7 +34,7 @@
 
 - **[[Workshop 2]]**
 
-### Week 3
+### Week 3 - Animation and Interaction
 
 - [[Simple Animation]]
 
@@ -48,9 +48,11 @@
 
 - **[[Workshop 3]]**
 
-### Week 4
+### Week 4 - Images and Games
 
 * [[Working with images]]
+
+* [[Keyboard event handling]]
 
 * [[Making a simple game]]
 
