@@ -42,3 +42,55 @@ Note that it is also possible to perform an absolute calculation manually using 
 
 But generally `Math.abs()` is used because it is shorter.
 
+# Game with collision
+
+Here is a simple example of a game where when the robot overlaps the ellipse the ellipse moves. Note that the robot and ellipse always start in the same positions, and the ellipse only moves once to a new position.
+
+
+	var img;  // Declare variable 'img'.
+	var robotX;
+	var robotY;
+	var targetX = 100;
+	var targetY = 20;
+
+	function setup() {
+	  createCanvas(400, 400);
+	  img = loadImage("robot.png");  // Load the image
+	  robotX = width / 2;
+	  robotY = height / 2;
+	}
+
+	function draw() {
+	  background('white');
+	  // Displays the image at its actual size at point (0,0)
+	  //image(img, 0, 0);
+	  // Displays the image at point (0, height/2) at half size
+	  image(img, robotX - img.width / 2, robotY - img.height / 2);
+
+	  ellipse(targetX, targetY, 40, 40);
+	  text("x: " + robotX, 5, 15);
+	  text("y: " + robotY, 5, 30);
+	}
+
+	function keyPressed() {
+	  if (keyCode === LEFT_ARROW) {
+	    robotX -= 5;
+	  }
+	  if (keyCode === RIGHT_ARROW) {
+	    robotX += 5;
+	  }
+	  if (keyCode === UP_ARROW) {
+	    robotY -= 5;
+	  }
+	  if (keyCode === DOWN_ARROW) {
+	    robotY += 5;
+	  }
+	  
+	  var dx = Math.abs(robotX - targetX);
+	  var dy = Math.abs(robotY - targetY);
+	  
+	  if (dx < 20 && dy < 20) {
+	    targetX = 300;
+	    targetY = 300;
+	  }
+	}  
