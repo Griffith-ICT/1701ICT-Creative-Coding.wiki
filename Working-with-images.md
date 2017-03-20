@@ -64,6 +64,5 @@ Use the `image()` function to draw the image onto the canvas in the `draw()` fun
       image(img, 50, 50);
     }
 
-In this example we are drawing the loaded image at the location (50, 50). There are some more options on the `image()` function which you can read about in the [reference](https://p5js.org/reference/#/p5/image).
-
+In this example we are drawing the loaded image at the location (50, 50). There are some more options on the `image()` function which you can read about in the [reference](https://p5js.org/reference/#/p5/image). One option is to modify the width and height of the drawn image, for example if the source image is larger than what you need, or perhaps to perform an image size animation.
 
