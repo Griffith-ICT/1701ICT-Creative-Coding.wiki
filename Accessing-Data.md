@@ -82,5 +82,17 @@ We can use a for loop, access the `"Threatened status"` column of each row, and 
 
     Number of extinct species: 90
 
+We can narrow our search to only count the number of extinct species in Queensland. The QLD column contains "Yes" if that species is found in Queensland.
+
+    var extinct = 0;
+    for (var i = 0; i < table.getRowCount(); i++) {
+      //print("Scientific name for row " + i + ": " + table.get(i, "Scientific Name"));
+      if (table.get(i, "Threatened status") == "Extinct" && table.get(i, "QLD") == "Yes") {
+        extinct++;
+      }
+    }
+    print("Number of extinct species in Qld: " + extinct);
+
+    Number of extinct species in Qld: 26
 
 
