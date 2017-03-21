@@ -66,6 +66,21 @@ e.g.:
     Scientific name for row 1806: Diomedea epomophora
     Scientific name for row 1807: Diomedea exulans
 
+## Counting Data
+
+In the data file each species is labelled as either Extinct, Endangered, or Vulnerable. We want to know the number of Extinct species.
+
+We can use a for loop, access the `"Threatened status"` column of each row, and test if it has the value `"Extinct"`.
+
+    var extinct = 0;
+    for (var i = 0; i < table.getRowCount(); i++) {
+      if (table.get(i, "Threatened status") == "Extinct") {
+        extinct++;
+      }
+    }
+    print("Number of extinct species: " + extinct);
+
+    Number of extinct species: 90
 
 
 
