@@ -86,7 +86,6 @@ We can narrow our search to only count the number of extinct species in Queensla
 
     var extinct = 0;
     for (var i = 0; i < table.getRowCount(); i++) {
-      //print("Scientific name for row " + i + ": " + table.get(i, "Scientific Name"));
       if (table.get(i, "Threatened status") == "Extinct" && table.get(i, "QLD") == "Yes") {
         extinct++;
       }
