@@ -80,7 +80,7 @@
 
 ### Week 6 - Data
 
-* Accessing Data
+* [[Accessing Data]]
 
 Accessing Data
 
