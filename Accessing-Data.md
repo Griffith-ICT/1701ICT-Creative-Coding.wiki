@@ -35,5 +35,10 @@ The `loadTable()` function returns a special p5.js [table](https://p5js.org/refe
 
 In this example we have used the `print()` function. The `print()` function outputs text to the console. This is useful for debugging.
 
+In this case it prints out that there are 1808 rows in the file:
+
+    Number of rows: 1808
+
+
 
 
