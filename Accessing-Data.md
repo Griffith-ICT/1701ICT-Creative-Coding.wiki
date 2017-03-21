@@ -51,6 +51,20 @@ For example the following returns the Scientific Name for the first row:
 
     Scientific Name: Neophoca cinerea
 
+We could use a loop to get all of the scientific names:
+
+    for (var i = 0; i < table.getRowCount(); i++) {
+      print("Scientific name for row " + i + ": " + table.get(i, "Scientific Name"));
+    }
+
+e.g.:
+
+    Scientific name for row 1802: Chamelaucium sp. Gingin (N.G.Marchant 6)
+    Scientific name for row 1803: Acacia terminalis subsp. terminalis MS
+    Scientific name for row 1804: Hypotaenidia philippensis andrewsi
+    Scientific name for row 1805: Hypotaenidia philippensis macquariensis
+    Scientific name for row 1806: Diomedea epomophora
+    Scientific name for row 1807: Diomedea exulans
 
 
 
