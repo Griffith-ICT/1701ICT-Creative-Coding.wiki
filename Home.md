@@ -78,9 +78,9 @@
 
 * **[[Workshop 5]]**
 
-### Week 6
+### Week 6 - Data
 
-* [[Potpourri]]
+* Accessing Data
 
 Accessing Data
 
