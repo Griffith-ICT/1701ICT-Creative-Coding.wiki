@@ -39,6 +39,19 @@ In this case it prints out that there are 1808 rows in the file:
 
     Number of rows: 1808
 
+We can also get the number of columns using `table.getColumnCount()` which in this case returns 27.
+
+## Iterating through data
+
+The p5.js table object provides a `get()` function which allows us to get the value at a particular row and column. The row is specified first followed by the column. The row is a number starting from 0, whereas the column may either also be a number starting from zero or the title of the column.
+
+For example the following returns the Scientific Name for the first row:
+
+    print("Scientific Name: " + table.get(0, "Scientific Name"));
+
+    Scientific Name: Neophoca cinerea
+
+
 
 
 
