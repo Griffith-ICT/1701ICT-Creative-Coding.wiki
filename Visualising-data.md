@@ -22,3 +22,17 @@ We are going to use nested for loops. The outer loop will go through the states 
 
 We can print out the extinct array to see how many species are extinct for each state:
 
+    for (var s = 0; s < states.length; s++) {
+      print(states[s] + ": " + extinct[s]);
+    }
+
+Which produces:
+
+    ACT: 0
+    NSW: 32
+    NT: 11
+    QLD: 26
+    SA: 20
+    TAS: 10
+    VIC: 12
+    WA: 26
