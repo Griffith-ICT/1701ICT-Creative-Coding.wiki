@@ -23,6 +23,15 @@ An example CSV file with a header line describing each column:
 
 This data is from an open data set on the [Australian Government's Open Data Portal](http://data.gov.au/dataset/ae652011-f39e-4c6c-91b8-1dc2d2dfee8f/resource/ab6c9078-ac64-41e0-9987-3e38da53d277/download/epbcthreatenedspecies.csv).
 
+To load this file using the `loadTable()` function we will need to indicate that the file contains headers:
+
+    var table = loadTable("http://data.gov.au/dataset/ae652011-f39e-4c6c-91b8-1dc2d2dfee8f/resource/ab6c9078-ac64-41e0-9987-3e38da53d277/download/epbcthreatenedspecies.csv", "header");
+
+The `loadTable()` function returns a special p5.js [table](https://p5js.org/reference/#/p5.Table) object. The table object contains a function `getRowCount()` which returns the number of rows.
+
+    print("Number of rows: " + table.getRowCount());
+
+In this example we have used the `print()` function. The `print()` function outputs text to the console. This is useful for debugging.
 
 
 
