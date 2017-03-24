@@ -51,6 +51,6 @@ The iterative approach is similar to the dependency approach discussed in the pr
 
 For example, in the previous game example, an iterative approach may implement all 6 tasks once, without final graphics, or perfect game play, and then go through all 6 tasks again multiple iterations until the final game is ready. However, since the 6 tasks have been implemented at the start there may not be the need to go through all 6 tasks each iteration, an iteration may only fine tune one task such as updating the score or how the objects move and collide.
 
-
+Next: [[Algorithms]]
 
 
