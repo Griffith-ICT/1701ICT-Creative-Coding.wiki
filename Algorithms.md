@@ -68,6 +68,8 @@ Generally speaking the algorithm should capture the control structures in the pr
 
 Below is an example of a difficult calculation that may only require a single line of code but requires some thinking.
 
+## Calculations
+
 Problem: I want to move an object along a trajectory such that it models gravity.
 
 How are we going to solve this problem?
@@ -102,6 +104,16 @@ The x axis will change at constant speed. It is not affected by gravity. There w
 
 What happens when the object hits the ground? Will it bounce? How much will it bounce? Will an object travel horizontally forever without slowing down?
 
-We can model friction to slow the object down both vertically and horizontally.
+We can model friction to slow the object down both vertically and horizontally. Friction is a force. Force can be represented as mass x acceleration. In other words it can simply be a deceleration applied to the x axis.
 
--->
+    vX = vX - frictionX / frameRate();
+
+When the ball bounces the velocity of the y axis will reverse. If we want the next bounce not to be as high, we can make the velocity a proportion of the existing velocity, e.g.:
+
+    if (y < 0) {
+        vY = -vY * 0.8;
+    }
+
+In this example the bounce velocity is only 80% of the initial velocity.
+
+Given our units are in metres, we need to think about how this translates to pixels. Is one pixel a metre? Or 10 pixels? We need to divide or multiple our co-ordinates accordingly.
