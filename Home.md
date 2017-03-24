@@ -80,6 +80,8 @@
 
 ### Week 6 - Data
 
+* [[Solving Problems]]
+
 * [[Accessing data]]
 
 * [[Visualising data]]
