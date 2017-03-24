@@ -64,10 +64,11 @@ Next we need for check for object collisions. There are 100 objects we need chec
 
 Even though the algorithm requires more work to translate into a workable JavaScript program, it makes the overall structure of the algorithm easy to read and understand. In this form we should be able to find logic errors.
 
-The next step is to translate the algorithm into code.
+Generally speaking the algorithm should capture the control structures in the program, i.e. loops and if statements (and later functions). Line by line syntax is not required nor is specific calculations. However, certain difficult maths should be worked out before implementation and can be included in the formula.
 
-<!--
-An example, I want to move an object along a trajectory such that it models gravity.
+Below is an example of a difficult calculation that may only require a single line of code but requires some thinking.
+
+Problem: I want to move an object along a trajectory such that it models gravity.
 
 How are we going to solve this problem?
 
@@ -87,6 +88,20 @@ So it might be tempting to think that we just need to reduce the velocity `v` by
 
 However, p5.js renders at 30fps. So the amount the object changes per frame will be 1/30th of what it would be per second, the change in velocity per frame will be:
 
-   v = v - g / frameRate();
+    v = v - g / frameRate();
+
+The vertical position of the object will be stored in `y`. We need to add `v` to `y` each second. But once again our frame rate is much higher so we need to add 1/30th of the velocity to `y`:
+
+    y = y + v / frameRate();
+
+As the object shoots across the screen the vertical axis changes with gravity. But what about the x axis?
+
+The x axis will change at constant speed. It is not affected by gravity. There will be a different velocity for the x axis:
+
+    x = x + vX / frameRate();
+
+What happens when the object hits the ground? Will it bounce? How much will it bounce? Will an object travel horizontally forever without slowing down?
+
+We can model friction to slow the object down both vertically and horizontally.
 
 -->
