@@ -74,7 +74,7 @@
 
 * [[Object mouse interaction]]
 
-* [[GUI componenents]]
+* [[GUI components]]
 
 * **[[Workshop 5]]**
 
