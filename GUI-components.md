@@ -28,7 +28,7 @@ We begin by creating a slider variable `var slider`. This will hold a reference 
 
 In the setup function we create the slider itself using the `createSlider()` function. The `createSlider()` function takes a number of parameters. The first two parameters are the `min` and `max` values of the slider. In this case the slider will be used to change the background colour so the min and max values are the min and max values for colour (0 to 255). The next parameter is optional and allows you to set the initial value of the slider, in this case 100, which is a dark grey.
 
-The `createSlider()` function will also add the created slider to the canvas so that it is visible. By default it will be in the app left position. We can set the position of the slider using the `slider.position()` function. We can also apply CSS styles to the object, in the example above the width is set to 80 pixels.
+The `createSlider()` function will also add the created slider to the HTML page *but* outside the canvas. To move the slider inside the canvas we need to set its position. We can set the position of the slider using the `slider.position()` function. We can also apply CSS styles to the object, in the example above the width is set to 80 pixels.
 
 In the `draw()` function the slider's value is accessed using `slider.value()`. We can then directly place that value as the background's greyscale value.
 
