@@ -64,7 +64,7 @@
 
 * **[[Workshop 4]]**
 
-### Week 5 - Multiple objects, sound
+### Week 5 - Multiple objects, GUI components
 
 * [[Arrays]]
 
@@ -74,7 +74,7 @@
 
 * [[Object mouse interaction]]
 
-* [[Sound]]
+* [[GUI componenents]]
 
 * **[[Workshop 5]]**
 
