@@ -108,7 +108,7 @@ while loops
 
 ### Week 7 - Time
 
-[[Framecount]]
+[[Counters and Modulo]]
 
 3D graphics
 
