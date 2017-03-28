@@ -82,9 +82,9 @@
 
 * [[Solving Problems]]
 
-* [[Accessing data]]
-
 * [[Algorithms]]
+
+* [[Accessing data]]
 
 * [[Visualising data]]
 
