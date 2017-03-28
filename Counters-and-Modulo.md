@@ -39,5 +39,5 @@ This is how you can use it:
       // play sound
     }
 
-
+[Practice Modulo arithmetic (Khan Academy)](https://www.khanacademy.org/computing/computer-science/cryptography/modarithmetic/e/modulo-operator)
 
