@@ -33,3 +33,19 @@ The `createSlider()` function will also add the created slider to the canvas so 
 In the `draw()` function the slider's value is accessed using `slider.value()`. We can then directly place that value as the background's greyscale value.
 
 Because the draw() function is called continuously any changes to the slider will be visible immediately in the background colour. Note that event handling isn't being used, we are simply polling the value of the slider.
+
+## Changing the Framerate
+
+We can use the slider to change the speed of our game.
+
+The default frame rate is 30 fps. We can set a range from 1 to 100.
+
+    function setup() {
+      slider = createSlider(0, 100, 30);
+    }
+
+On each draw() frame we will set the frame rate to the value of the slider:
+
+    function draw() {
+      frameRate(slider.value());
+    }
