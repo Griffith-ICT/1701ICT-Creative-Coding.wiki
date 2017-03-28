@@ -84,6 +84,8 @@
 
 * [[Accessing data]]
 
+* [[Algorithms]]
+
 * [[Visualising data]]
 
 Accessing Data
