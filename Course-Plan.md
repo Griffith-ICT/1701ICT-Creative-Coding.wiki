@@ -41,7 +41,7 @@ Note that JavaScript has grown into a comprehensive programming language that ca
 
 p5.js is just a tool and there are many other alternatives. The most important aspect of this course exploring how to create interesting visualisations and interactions.
 
-[A short history of procedural art](A short history of procedural art)
+[[A short history of procedural art]]
 
 [Interaction](Interaction)
 
